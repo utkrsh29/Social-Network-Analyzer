@@ -1,0 +1,21 @@
+Dataset: Zachary's Karate Club Graph
+Source: Built-in dataset from the NetworkX library
+
+Description:
+This dataset represents the social connections between 34 members of a
+university karate club, as observed by Wayne Zachary in 1977. An edge
+between two nodes means those members regularly interacted outside of
+club meetings.
+
+The club eventually split into two groups after a conflict between the
+instructor (node 0) and the club president (node 33). This dataset is
+widely used in social network analysis to study community detection and
+influence.
+
+Number of nodes: 34
+Number of edges: 78
+
+Reference:
+Zachary, W. W. (1977). "An information flow model for conflict and
+fission in small groups." Journal of Anthropological Research, 33(4),
+452-473.
